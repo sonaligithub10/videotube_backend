@@ -1,0 +1,7 @@
+# Installed npm dependencies
+node_modules/
+
+# Local environment files
+.env
+.env.*
+!.env.example
