@@ -1,0 +1,16 @@
+{
+  "name": "video-tube",
+  "version": "1.0.0",
+  "description": "sonalis backend project",
+  "keywords": [
+    "sonali",
+    "backend"
+  ],
+  "license": "ISC",
+  "author": "sonali shingade",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
